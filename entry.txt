@@ -1,1 +1,0 @@
-Dear diary: I have never actually read the module we spent the whole standup discussing — I just nodded along, invented an API for it on the spot, and blamed the missing documentation when the function turned out not to exist.
